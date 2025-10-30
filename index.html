@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StackMentalist</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    .dropdown-active > ul {
+      display: block !important;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md fixed w-full top-0 left-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+      <h1 class="text-2xl font-bold">
+        Stack<span class="text-indigo-600">Mentalist</span>
+      </h1>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" class="md:hidden text-3xl focus:outline-none">
+        ☰
+      </button>
+
+      <!-- Navbar Links -->
+      <ul id="menuList" class="hidden md:flex flex-col md:flex-row md:space-x-6 absolute md:static bg-white md:bg-transparent left-0 w-full md:w-auto top-14 md:top-0 shadow-md md:shadow-none animate-fadeIn">
+
+        <!-- Company -->
+        <li class="relative dropdown">
+          <button class="dropdown-btn hover:text-white hover:bg-black px-3 py-2 rounded-md block w-full text-left md:w-auto">Company</button>
+          <ul class="hidden bg-white text-black mt-2 rounded shadow-lg absolute md:w-48 w-full left-0">
+            <li><a href="./company.html" class="block px-4 py-2 hover:bg-gray-200">Overview</a></li>
+            <li><a href="./leaders.html" class="block px-4 py-2 hover:bg-gray-200">Leaders</a></li>
+          </ul>
+        </li>
+
+        <!-- Services -->
+        <li class="relative dropdown">
+          <button class="dropdown-btn hover:text-white hover:bg-black px-3 py-2 rounded-md block w-full text-left md:w-auto">Services</button>
+          <ul class="hidden bg-white text-black mt-2 rounded shadow-lg absolute md:w-60 w-full left-0 max-h-96 overflow-y-auto">
+            <li><a href="./services.html" class="block px-4 py-2 hover:bg-gray-200">App Development</a></li>
+            <li><a href="#" class="block px-4 py-2 hover:bg-gray-200">Data Services</a></li>
+            <li><a href="#" class="block px-4 py-2 hover:bg-gray-200">Cloud DevOps</a></li>
+            <li><a href="#" class="block px-4 py-2 hover:bg-gray-200">IoT & Automation</a></li>
+            <li><a href="#" class="block px-4 py-2 hover:bg-gray-200">WordPress Development</a></li>
+            <li><a href="#" class="block px-4 py-2 hover:bg-gray-200">System Design</a></li>
+            <li><a href="#" class="block px-4 py-2 hover:bg-gray-200">Big Data</a></li>
+            <li><a href="#" class="block px-4 py-2 hover:bg-gray-200">UI/UX</a></li>
+            <li><a href="#" class="block px-4 py-2 hover:bg-gray-200">Cybersecurity</a></li>
+          </ul>
+        </li>
+
+        <li><a href="./career.html" class="hover:text-white hover:bg-black px-3 py-2 rounded-md block">Career</a></li>
+        <li><a href="./blog.html" class="hover:text-white hover:bg-black px-3 py-2 rounded-md block">Blog</a></li>
+
+        <!-- Language -->
+        <li class="relative dropdown">
+          <button class="dropdown-btn hover:text-white hover:bg-black px-3 py-2 rounded-md block w-full text-left md:w-auto">Language</button>
+          <ul class="hidden bg-white text-black mt-2 rounded shadow-lg absolute md:w-40 w-full left-0">
+            <li><a href="#" class="block px-4 py-2 hover:bg-gray-200">English</a></li>
+            <li><a href="#" class="block px-4 py-2 hover:bg-gray-200">Hindi</a></li>
+            <li><a href="#" class="block px-4 py-2 hover:bg-gray-200">Other</a></li>
+          </ul>
+        </li>
+
+        <li><a href="/StackmentalistWebsite/contact.htm" class="hover:text-white hover:bg-black px-3 py-2 rounded-md block">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="mt-20 flex flex-col md:flex-row items-center justify-between px-8 py-20 bg-gradient-to-r from-indigo-100 to-blue-50 animate-fadeIn">
+    <div class="md:w-1/2 space-y-5">
+      <h2 class="text-4xl md:text-5xl font-bold leading-tight">
+        Empowering Innovation with <span class="text-indigo-600">StackMentalist</span>
+      </h2>
+      <p class="text-lg text-gray-600">
+        Delivering cutting-edge tech solutions across App Development, Cloud, IoT, and AI-driven automation.
+      </p>
+      <a href="./services.html" class="inline-block bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700">Explore Services</a>
+    </div>
+    <div class="md:w-1/2 mt-8 md:mt-0">
+      <img src="img/logo.svg" alt="StackMentalist" class="w-full rounded-xl shadow-lg transform hover:scale-105 transition">
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="bg-white py-20 px-6 md:px-16">
+    <div class="max-w-7xl mx-auto text-center mb-16">
+      <h2 class="text-4xl font-bold text-gray-900 mb-4">Why Choose <span class="text-indigo-600">StackMentalist</span>?</h2>
+      <p class="text-gray-600 max-w-3xl mx-auto">We combine innovation, strategy, and technology to deliver world-class digital solutions that empower businesses worldwide.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+      <div class="p-8 bg-gray-50 rounded-2xl shadow hover:shadow-2xl transition"><div class="text-indigo-600 text-5xl mb-4">🚀</div><h3 class="text-xl font-semibold mb-3">Innovation at Core</h3><p class="text-gray-600">Next-gen technologies and forward-thinking strategies drive our success.</p></div>
+      <div class="p-8 bg-gray-50 rounded-2xl shadow hover:shadow-2xl transition"><div class="text-indigo-600 text-5xl mb-4">🤝</div><h3 class="text-xl font-semibold mb-3">Client-Centric Approach</h3><p class="text-gray-600">Every solution we craft focuses on long-term value and measurable outcomes.</p></div>
+      <div class="p-8 bg-gray-50 rounded-2xl shadow hover:shadow-2xl transition"><div class="text-indigo-600 text-5xl mb-4">💡</div><h3 class="text-xl font-semibold mb-3">Expert Team</h3><p class="text-gray-600">Creativity and precision define our professional expertise.</p></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-white py-20 px-6 md:px-16">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div data-aos="fade-right">
+        <h2 class="text-4xl font-bold text-gray-900 mb-4">Let’s Build Something <span class="text-indigo-600">Amazing</span> Together 🚀</h2>
+        <p class="text-gray-600 mb-6">Connect with StackMentalist today — let’s create something impactful.</p>
+        <div class="space-y-3 text-gray-700">
+          <p>📍 Pune, India</p><p>📧 contact@stackmentalist.com</p><p>📞 +91 98765 43210</p>
+        </div>
+      </div>
+      <div data-aos="fade-left" class="bg-gray-50 p-8 rounded-2xl shadow-lg">
+        <form class="space-y-4">
+          <input type="text" placeholder="Full Name" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-indigo-500">
+          <input type="email" placeholder="Email" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-indigo-500">
+          <textarea placeholder="Message..." rows="4" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-indigo-500"></textarea>
+          <button type="submit" class="bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 text-center py-6">
+    <p>© 2025 StackMentalist | All Rights Reserved</p>
+  </footer>
+
+  <!-- AI Bot -->
+  <div id="chatPopup" class="hidden fixed bottom-20 right-6 bg-white w-72 rounded-xl shadow-xl border p-3">
+    <div class="flex justify-between items-center mb-2">
+      <h3 class="font-semibold text-indigo-600">AI Assistant</h3>
+      <button id="closePopup" class="text-gray-400 hover:text-red-500">✖</button>
+    </div>
+    <div class="bg-gray-100 p-2 rounded-lg h-32 text-sm overflow-y-auto">
+      <p><strong>Bot:</strong> Hi there! How can I assist you today?</p>
+    </div>
+  </div>
+
+  <button id="openPopup" class="fixed bottom-6 right-6 bg-indigo-600 text-white px-4 py-3 rounded-full shadow-lg hover:bg-indigo-700">🤖</button>
+
+  <!-- Script -->
+  <script>
+    AOS.init({ duration: 1000, offset: 100, once: true });
+
+    // Mobile Menu
+    const menuBtn = document.getElementById("menuBtn");
+    const menuList = document.getElementById("menuList");
+    menuBtn.addEventListener("click", () => menuList.classList.toggle("hidden"));
+
+    // Dropdown fix for click
+    document.querySelectorAll(".dropdown").forEach(drop => {
+      const btn = drop.querySelector(".dropdown-btn");
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        document.querySelectorAll(".dropdown").forEach(d => {
+          if (d !== drop) d.classList.remove("dropdown-active");
+        });
+        drop.classList.toggle("dropdown-active");
+      });
+    });
+
+    // Close dropdown on outside click
+    window.addEventListener("click", () => {
+      document.querySelectorAll(".dropdown").forEach(d => d.classList.remove("dropdown-active"));
+    });
+
+    // AI Popup
+    const openPopup = document.getElementById("openPopup");
+    const closePopup = document.getElementById("closePopup");
+    const chatPopup = document.getElementById("chatPopup");
+    openPopup.addEventListener("click", () => chatPopup.classList.remove("hidden"));
+    closePopup.addEventListener("click", () => chatPopup.classList.add("hidden"));
+  </script>
+
+</body>
+</html>
